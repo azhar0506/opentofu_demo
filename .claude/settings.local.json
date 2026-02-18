@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(tofu version:*)",
+      "Bash(docker --version:*)",
+      "Bash(make diff:*)",
+      "Bash(docker info:*)",
+      "Bash(docker context inspect:*)",
+      "Bash(open:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(curl:*)",
+      "Bash(python3:*)",
+      "Bash(tofu init:*)",
+      "Bash(tofu plan:*)",
+      "Bash(tofu -chdir=/Users/azhar/Documents/OpenTofu_demo/infra apply:*)",
+      "Bash(docker-compose:*)",
+      "Bash(until curl -sf http://localhost:4566/_localstack/health)",
+      "Bash(do printf \".\")",
+      "Bash(done)",
+      "Bash(BASE=\"http://localhost:4566/restapis/ecp5gwrcdr/dev/_user_request_\")",
+      "Bash(__NEW_LINE_591ab64f56b98a48__ echo \"=== Raw POST response ===\")",
+      "Read(//tmp/**)",
+      "Bash(aws:*)",
+      "Bash(pip3 show:*)",
+      "Bash(tofu -chdir=/Users/azhar/Documents/OpenTofu_demo/infra workspace list:*)",
+      "Bash(tofu -chdir=/Users/azhar/Documents/OpenTofu_demo/infra destroy:*)",
+      "Bash(make:*)"
+    ]
+  }
+}
